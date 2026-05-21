@@ -44,7 +44,15 @@
       "Bash(wait)",
       "Bash(pkill -f \"astro dev\")",
       "Bash(pnpm build *)",
-      "Bash(pkill -f \"astro\")"
+      "Bash(pkill -f \"astro\")",
+      "Bash(curl -s http://localhost:4321/posts/hello-world/)",
+      "Bash(pm2 --version)",
+      "Bash(caddy version *)",
+      "Bash(pm2 start *)",
+      "Bash(pm2 save *)",
+      "Bash(caddy reload *)",
+      "Bash(pm2 restart *)",
+      "Bash(git remote *)"
     ]
   }
 }
