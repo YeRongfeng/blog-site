@@ -29,6 +29,10 @@ export default defineConfig({
 	site: "https://www.784567.xyz/",
 	base: "/",
 	trailingSlash: "always",
+	server: {
+		host: "0.0.0.0",
+		allowedHosts: ["www.784567.xyz"],
+	},
 	integrations: [
 		tailwind({
 			nesting: true,
