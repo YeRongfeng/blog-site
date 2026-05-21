@@ -1,0 +1,105 @@
+<h2>哪种布局感觉更接近你想要的？</h2>
+<p class="subtitle">都是"简约但不单调"方向，但各有侧重</p>
+
+<div class="cards">
+  <div class="card" data-choice="a" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup">
+        <div class="mockup-body">
+          <div class="mock-nav" style="display:flex;justify-content:space-between;padding:16px 24px;border-bottom:1px solid #e5e7eb;font-size:14px">
+            <span style="font-weight:700;font-size:18px">Your Name</span>
+            <span style="display:flex;gap:20px"><span>Blog</span><span>Projects</span><span>About</span></span>
+          </div>
+          <div style="padding:48px 24px;max-width:680px;margin:0 auto">
+            <div style="margin-bottom:40px">
+              <p style="font-size:13px;color:#6b7280;margin-bottom:8px">May 2026</p>
+              <h3 style="margin:0 0 6px 0;font-size:20px;font-weight:600">Building a Design System from Scratch</h3>
+              <p style="margin:0;font-size:14px;color:#6b7280;line-height:1.6">How we migrated 200+ components to a unified token-based architecture.</p>
+              <div style="display:flex;gap:8px;margin-top:12px"><span style="font-size:11px;padding:2px 8px;background:#f3f4f6;border-radius:12px">React</span><span style="font-size:11px;padding:2px 8px;background:#f3f4f6;border-radius:12px">Design</span></div>
+            </div>
+            <div style="margin-bottom:40px">
+              <p style="font-size:13px;color:#6b7280;margin-bottom:8px">April 2026</p>
+              <h3 style="margin:0 0 6px 0;font-size:20px;font-weight:600">Why I Switched to Neovim</h3>
+              <p style="margin:0;font-size:14px;color:#6b7280;line-height:1.6">After 5 years of VS Code, here's what finally made me switch.</p>
+              <div style="display:flex;gap:8px;margin-top:12px"><span style="font-size:11px;padding:2px 8px;background:#f3f4f6;border-radius:12px">Tools</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>A — 杂志列表风</h3>
+      <p>文章按时间线排列，标签点缀，字体驱动。干净但有信息密度。适合以文字内容为主的博客。</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="b" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup">
+        <div class="mockup-body">
+          <div class="mock-nav" style="display:flex;justify-content:space-between;padding:16px 24px;border-bottom:1px solid #e5e7eb;font-size:14px">
+            <span style="font-weight:700;font-size:18px">Your Name</span>
+            <span style="display:flex;gap:20px"><span>Blog</span><span>Projects</span><span>About</span></span>
+          </div>
+          <div style="padding:48px 24px">
+            <div style="text-align:center;margin-bottom:40px">
+              <div class="placeholder" style="width:80px;height:80px;border-radius:50%;margin:0 auto 16px"></div>
+              <h3 style="margin:0 0 4px 0;font-size:22px;font-weight:600">Your Name</h3>
+              <p style="margin:0;font-size:13px;color:#6b7280">Frontend developer, open source enthusiast.</p>
+            </div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:640px;margin:0 auto">
+              <div style="border:1px solid #e5e7eb;border-radius:8px;padding:16px">
+                <p style="font-size:12px;color:#6b7280;margin:0 0 4px">May 2026</p>
+                <h4 style="margin:0 0 4px 0;font-size:15px;font-weight:600">Building a Design System</h4>
+                <p style="margin:0;font-size:12px;color:#6b7280;line-height:1.5">Migrating 200+ components to token-based architecture.</p>
+              </div>
+              <div style="border:1px solid #e5e7eb;border-radius:8px;padding:16px">
+                <p style="font-size:12px;color:#6b7280;margin:0 0 4px">April 2026</p>
+                <h4 style="margin:0 0 4px 0;font-size:15px;font-weight:600">Switching to Neovim</h4>
+                <p style="margin:0;font-size:12px;color:#6b7280;line-height:1.5">After 5 years of VS Code, here's what changed.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>B — 个人名片 + 卡片网格</h3>
+      <p>顶部是简短个人介绍，文章用卡片网格展示。视觉上有层次感，不死板。</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="c" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup">
+        <div class="mockup-body">
+          <div class="mock-nav" style="display:flex;justify-content:space-between;padding:16px 24px;border-bottom:1px solid #e5e7eb;font-size:14px">
+            <span style="font-weight:700;font-size:18px">Your Name</span>
+            <span style="display:flex;gap:20px"><span>Blog</span><span>Projects</span><span>About</span></span>
+          </div>
+          <div style="padding:64px 24px;max-width:700px;margin:0 auto">
+            <div style="margin-bottom:48px">
+              <h2 style="margin:0 0 8px 0;font-size:28px;font-weight:600">Hi, I'm ___ 👋</h2>
+              <p style="margin:0;font-size:14px;color:#6b7280;line-height:1.7">I write about frontend development, developer tools, and occasionally about coffee and photography.</p>
+            </div>
+            <p style="font-size:13px;color:#9ca3af;text-transform:uppercase;letter-spacing:1px;margin:0 0 16px">Recent Posts</p>
+            <div style="margin-bottom:32px;padding-bottom:24px;border-bottom:1px solid #f3f4f6">
+              <p style="font-size:12px;color:#6b7280;margin:0 0 4px">May 21, 2026</p>
+              <h3 style="margin:0 0 6px 0;font-size:18px;font-weight:600">Building a Design System from Scratch</h3>
+              <p style="margin:0;font-size:13px;color:#6b7280;line-height:1.6">How we migrated 200+ components to a unified token-based architecture that supports both light and dark modes out of the box.</p>
+            </div>
+            <div style="margin-bottom:32px;padding-bottom:24px;border-bottom:1px solid #f3f4f6">
+              <p style="font-size:12px;color:#6b7280;margin:0 0 4px">April 28, 2026</p>
+              <h3 style="margin:0 0 6px 0;font-size:18px;font-weight:600">Why I Switched to Neovim</h3>
+              <p style="margin:0;font-size:13px;color:#6b7280;line-height:1.6">After 5 years of VS Code, here's what finally convinced me to make the switch.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>C — 友好问候 + 长列表</h3>
+      <p>顶部有个人问候语，文章以较大的摘要列表呈现。让人感觉有温度、有内容深度。</p>
+    </div>
+  </div>
+</div>
