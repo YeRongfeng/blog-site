@@ -3,9 +3,9 @@ import { Icon } from "astro-icon/components";
 ---
 
 <!-- There can't be a filter on parent element, or it will break `fixed` -->
-<div class="back-to-top-wrapper hidden lg:block">
+<div class="back-to-top-wrapper">
     <div id="back-to-top-btn" class="back-to-top-btn hide flex items-center rounded-2xl overflow-hidden transition" onclick="backToTop()">
-        <button aria-label="Back to Top" class="btn-card h-[3.75rem] w-[3.75rem]">
+        <button aria-label="Back to Top" class="btn-card h-10 w-10 md:h-[3.75rem] md:w-[3.75rem]">
             <Icon name="material-symbols:keyboard-arrow-up-rounded" class="mx-auto"></Icon>
         </button>
     </div>
@@ -26,11 +26,13 @@ import { Icon } from "astro-icon/components";
     font-weight: bold
     border: none
     position: fixed
-    bottom: 10rem
+    bottom: 6rem
+    right: 1.5rem
     opacity: 1
     cursor: pointer
     transform: translateX(5rem)
     pointer-events: auto
+    z-index: 40
     i
         font-size: 1.75rem
     &.hide
@@ -40,6 +42,10 @@ import { Icon } from "astro-icon/components";
     &:active
       transform: translateX(5rem) scale(0.9)
 
+@media (min-width: 1024px)
+    .back-to-top-btn
+        bottom: 10rem
+        right: auto
 </style>
 
 <script is:raw is:inline>
