@@ -52,7 +52,8 @@
       "Bash(pm2 save *)",
       "Bash(caddy reload *)",
       "Bash(pm2 restart *)",
-      "Bash(git remote *)"
+      "Bash(git remote *)",
+      "Bash(curl -s http://localhost:4321/posts/markdown-style-test/)"
     ]
   }
 }
