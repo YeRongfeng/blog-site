@@ -1,24 +1,18 @@
-<div id="reading-progress" style="position:fixed;top:0;left:0;width:0%;height:3px;background:var(--primary);z-index:100;transition:width 0.1s ease-out"></div>
+<div id="reading-progress" style="position:fixed;top:0;left:0;width:0%;height:3px;background:var(--primary);z-index:100;transition:width 80ms linear"></div>
 
-<script>
-class ReadingProgress extends HTMLElement {
-  connectedCallback() {
-    const bar = document.getElementById("reading-progress");
-    if (!bar) return;
+<script is:inline>
+(function() {
+  const bar = document.getElementById("reading-progress");
+  if (!bar) return;
 
-    const update = () => {
-      const scrollTop = window.scrollY;
-      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-      const progress = docHeight > 0 ? Math.min((scrollTop / docHeight) * 100, 100) : 0;
-      bar.style.width = `${progress}%`;
-    };
+  const update = () => {
+    const scrollTop = window.scrollY;
+    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    const progress = docHeight > 0 ? Math.min((scrollTop / docHeight) * 100, 100) : 0;
+    bar.style.width = `${progress}%`;
+  };
 
-    window.addEventListener("scroll", update, { passive: true });
-    update();
-  }
-}
-
-if (!customElements.get("reading-progress")) {
-  customElements.define("reading-progress", ReadingProgress);
-}
+  window.addEventListener("scroll", update, { passive: true });
+  update();
+})();
 </script>

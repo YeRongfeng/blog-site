@@ -151,6 +151,10 @@ const bannerOffset =
 	<body class=" min-h-screen transition " class:list={[{"lg:is-home": isHomePage, "enable-banner": enableBanner}]}
 		  data-overlayscrollbars-initialize
 	>
+		<div id="reading-progress" style="position:fixed;top:0;left:0;width:0%;height:3px;background:var(--primary);z-index:100;transition:width 80ms linear"></div>
+		<script is:inline>
+			(function(){var r=document.getElementById("reading-progress");if(!r)return;var u=function(){var s=window.scrollY,h=document.documentElement.scrollHeight-window.innerHeight,p=h>0?Math.min(s/h*100,100):0;r.style.width=p+"%"};window.addEventListener("scroll",u,{passive:!0});u()})();
+		</script>
 		<ConfigCarrier></ConfigCarrier>
 		<slot />
 
